@@ -440,3 +440,4 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(13,37,9,.08)}
 }
 .slides{z-index:0}
 @media (max-width:860px){.vine{margin-top:1.5rem}}
+.contact-list .soon{justify-self:start}
