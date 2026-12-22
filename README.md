@@ -20,17 +20,19 @@ Styles are in `assets/css/style.css`, logos in `assets/img/`.
 ## Preview locally
 
 ```
-python3 -m http.server 8000
+npx wrangler dev
 ```
 
-Then open http://localhost:8000.
+Then open http://localhost:8787. This uses the same settings as the live site. A plain `python3 -m http.server 8000` also works, but it won't show the 404 page.
 
-## Deploy on Cloudflare Pages
+## Deployment (Cloudflare Workers)
 
-1. In Cloudflare, go to Workers & Pages, then Create, then Pages, then Connect to Git.
-2. Pick this repository.
-3. Framework preset: **None**. Build command: leave empty. Build output directory: `/`.
-4. Deploy. Every push to the production branch redeploys the site.
+The site runs as a Cloudflare Worker named `tfhiwebsite` that serves the files in this repo as static assets. It is live at https://tfhiwebsite.godspowerolapade.workers.dev.
+
+- Cloudflare is connected to this repo, so every merge into `main` redeploys the site.
+- `wrangler.jsonc` holds the settings. It serves `404.html` for addresses that don't exist, and serves `about.html` at `/about`.
+- `.assetsignore` lists repo files that must not be published, such as this README. Add any new private file to it.
+- The `name` in `wrangler.jsonc` must stay the same as the Worker's name in Cloudflare.
 
 ## Content still needed
 
