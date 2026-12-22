@@ -1,5 +1,5 @@
 // TFHI site script: mobile menu, header shadow, scroll reveal, counters,
-// hero slideshow and ghost-word drift. Motion is skipped for people who
+// hero slideshow and leaf bloom. Motion is skipped for people who
 // ask their device for reduced motion, and the slideshow does not
 // autoplay when the browser is in data-saver mode.
 (function () {
@@ -23,7 +23,7 @@
   // Elements that fade up as they scroll into view
   var auto = document.querySelectorAll('.sec-head, .cards .card, .ways li, .tl li, .panel, .gallery .photo, .pgrid .photo, .form-card, .faq details, .path');
   for (var a = 0; a < auto.length; a++) auto[a].classList.add('rv');
-  var items = document.querySelectorAll('.rv');
+  var items = document.querySelectorAll('.rv, .vine');
   // Stagger siblings a little
   for (var i = 0; i < items.length; i++) {
     var el = items[i], idx = 0, s = el.previousElementSibling;
@@ -62,9 +62,32 @@
     for (var n = 0; n < nums.length; n++) { nums[n].textContent = '0'; cio.observe(nums[n]); }
   }
 
-  // Header shadow and ghost-word drift on scroll
+  // Hero headline: words rise in one after another
+  var h1 = document.querySelector('.hs-copy h1');
+  if (h1 && !reduce) {
+    var wi = 0;
+    (function wrap(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (c) {
+        if (c.nodeType === 3) {
+          var frag = document.createDocumentFragment();
+          c.textContent.split(/(\s+)/).forEach(function (part) {
+            if (!part) return;
+            if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+            var w = document.createElement('span'); w.className = 'w';
+            var inner = document.createElement('span'); inner.textContent = part;
+            inner.style.setProperty('--i', wi++);
+            w.appendChild(inner); frag.appendChild(w);
+          });
+          node.replaceChild(frag, c);
+        } else if (c.nodeType === 1) wrap(c);
+      });
+    })(h1);
+    h1.setAttribute('aria-label', h1.textContent.replace(/\s+/g, ' ').trim());
+  }
+
+  // Header shadow and leaf bloom on scroll
   var header = document.querySelector('header.site');
-  var ghosts = document.querySelectorAll('.ghost');
+  var ghosts = document.querySelectorAll('.bloom');
   var ticking = false;
   function onScroll() {
     if (header) header.classList.toggle('scrolled', window.scrollY > 8);
@@ -73,8 +96,10 @@
       for (var g = 0; g < ghosts.length; g++) {
         var r = ghosts[g].parentNode.getBoundingClientRect();
         if (r.bottom < 0 || r.top > vh) continue;
-        var x = ((r.top + r.height / 2) / vh - 0.5) * -120;
-        ghosts[g].style.setProperty('--gx', x.toFixed(1) + 'px');
+        // 0 as the section enters, 1 as it leaves
+        var t = Math.min(Math.max((vh - r.top) / (vh + r.height), 0), 1);
+        ghosts[g].style.setProperty('--rot', (t * 70 - 20).toFixed(1) + 'deg');
+        ghosts[g].style.setProperty('--sc', (0.8 + t * 0.3).toFixed(3));
       }
     }
     ticking = false;
@@ -101,7 +126,9 @@
     function go(i) {
       i = (i + slides.length) % slides.length;
       load(i); load((i + 1) % slides.length);
-      slides[cur].classList.remove('is-on'); dots[cur].classList.remove('is-on');
+      if (i === cur) return restart();
+      for (var q = 0; q < slides.length; q++) slides[q].classList.remove('was-on');
+      slides[cur].classList.remove('is-on'); slides[cur].classList.add('was-on'); dots[cur].classList.remove('is-on');
       cur = i;
       slides[cur].classList.add('is-on'); dots[cur].classList.add('is-on');
       restart();
