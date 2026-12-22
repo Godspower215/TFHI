@@ -13,11 +13,12 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Marcellus&family=Figtree:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
+<div class="rail" aria-hidden="true"><i></i><span>Faith-driven &middot; Family-centred</span></div>
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="index.html"><img src="assets/img/tfhi-logo.png" width="720" height="278" alt="Thriving Families Help Initiative, home"></a>
@@ -28,87 +29,148 @@
   <nav class="wrap drawer" id="drawer" aria-label="Mobile" hidden><h4>What we do</h4><a href="what-we-do.html">Overview</a><a href="what-we-do.html#how">How we work</a><a href="what-we-do.html#who">Who we serve</a><a href="what-we-do.html#journey">Our work so far</a><a href="what-we-do.html#summit">Family Impact Summit</a><h4>Stories</h4><a href="stories.html">Stories</a><h4>About us</h4><a href="about.html">Overview</a><a href="about.html#who">Who we are</a><a href="about.html#story">Our story</a><a href="about.html#where">Where we work</a><a href="contact.html">Contact us</a><h4>Take action</h4><a href="take-action.html">Overview</a><a href="take-action.html#pray">Pray with us</a><a href="take-action.html#volunteer">Volunteer</a><a href="take-action.html#partner">Partner with us</a><h4>Give</h4><a href="give.html">Give</a></nav>
 </header>
 <main id="main">
-<section class="hero">
-  <div class="wrap">
-    <div class="copy">
-      <p class="eyebrow">Faith-driven. Family-centred.</p>
-      <h1>Everyone deserves the chance to <em>thrive, not merely survive.</em></h1>
-      <p class="lead">We work with children, young people and parents in underserved communities in Nigeria, connecting whole families to education, nutrition, skills and economic opportunity so they can build sustainable livelihoods.</p>
-      <div class="ctas"><a class="btn btn-primary" href="give.html">Give to a family</a><a class="btn btn-ghost" href="what-we-do.html">See how we work</a></div>
+<section class="hero-show" aria-roledescription="carousel" aria-label="Welcome">
+  <div class="slides">
+    <figure class="slide is-on"><img src="assets/img/summit/hero-group.jpg" srcset="assets/img/summit/hero-group-m.jpg 800w, assets/img/summit/hero-group.jpg 1800w" sizes="100vw" width="1800" height="1000" alt="Families, young people, volunteers and speakers together at the Family Impact Summit 2026" fetchpriority="high"></figure>
+    <figure class="slide"><img data-src="assets/img/summit/panel-discussion.jpg" alt="Panel speakers sharing with families at the summit"></figure>
+    <figure class="slide"><img data-src="assets/img/summit/children-session.jpg" alt="Children and young people in their own session at the summit"></figure>
+    <figure class="slide"><img data-src="assets/img/summit/parents-circle.jpg" alt="Parents in a discussion circle at the summit"></figure>
+  </div>
+  <div class="shade" aria-hidden="true"></div>
+  <div class="wrap hs-copy">
+    <p class="eyebrow">Thriving Families Help Initiative</p>
+    <h1>Everyone deserves the chance to <span class="hl">thrive, not merely survive.</span></h1>
+    <p class="lead">A faith-driven, family-centred initiative working with children, young people and parents in underserved communities in Nigeria, so whole families can build lasting livelihoods.</p>
+    <div class="ctas"><a class="btn btn-primary" href="give.html">Give to a family <span aria-hidden="true">&rarr;</span></a><a class="btn btn-line" href="what-we-do.html">See how we work</a></div>
+  </div>
+  <div class="wrap hs-controls">
+    <div class="hs-dots" role="group" aria-label="Choose a slide">
+      <button type="button" class="is-on" aria-label="Slide 1 of 4"></button>
+      <button type="button" aria-label="Slide 2 of 4"></button>
+      <button type="button" aria-label="Slide 3 of 4"></button>
+      <button type="button" aria-label="Slide 4 of 4"></button>
     </div>
-    <div class="hero-art">
-      <div class="photo"><img src="assets/img/summit/group.jpg" alt="Families, young people and volunteers together at the Family Impact Summit 2026" fetchpriority="high"></div>
-      <img class="mark" src="assets/img/tfhi-mark.png" width="240" height="240" alt="">
+    <div class="hs-arrows">
+      <button type="button" data-go="prev" aria-label="Previous slide">&larr;</button>
+      <button type="button" data-go="pause" aria-label="Pause slideshow" aria-pressed="false"><span class="pz" aria-hidden="true"></span></button>
+      <button type="button" data-go="next" aria-label="Next slide">&rarr;</button>
     </div>
   </div>
+  <div class="hs-progress" aria-hidden="true"><i></i></div>
 </section>
 
-<section class="impact" aria-labelledby="impact-h">
+<section class="impact-float" aria-labelledby="impact-h">
   <div class="wrap">
-    <div class="impact-head"><h2 id="impact-h">Our impact so far</h2><p>Since April 2023</p></div>
+    <h2 id="impact-h" class="sr">Our impact so far</h2>
     <!-- TODO(content): update these figures when new numbers are available. Source: Executive Summary, March 2026. -->
     <div class="stats">
-      <div class="stat"><b>40</b><span>individuals reached</span></div>
-      <div class="stat"><b>10</b><span>families supported</span></div>
-      <div class="stat"><b>8</b><span>categories of essential food items distributed</span></div>
+      <div class="stat"><b data-count="40">40</b><span>individuals reached since April 2023</span></div>
+      <div class="stat"><b data-count="10">10</b><span>families supported</span></div>
+      <div class="stat"><b data-count="8">8</b><span>categories of essential food distributed</span></div>
       <div class="stat"><b>2023</b><span>the year we began, in April</span></div>
     </div>
   </div>
 </section>
 
-<section class="block">
-  <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">The problem</p><h2>Poverty passes from parents to children when nothing breaks the cycle</h2>
-      <p>Many families have real potential. What they lack is access to quality education, nutritious food, relevant skills and decent work. Without it, children inherit the same limits their parents faced.</p></div>
-    <div class="cards">
-      <div class="card"><span class="kicker">Children and young people</span><h3>Talent without a path</h3><p>Bright, ambitious children risk dropping out or leaving their gifts undeveloped because their families can't afford school, training or guidance.</p></div>
-      <div class="card"><span class="kicker">Parents and caregivers</span><h3>Skills without income</h3><p>Many parents have skills and the will to work, but lack the training, tools, networks or capital to turn them into a steady livelihood.</p></div>
-      <div class="card"><span class="kicker">The next generation</span><h3>A cycle that repeats</h3><p>When both are held back, the same hardship carries into the next generation. That is why we work with parents and children together.</p></div>
-    </div>
-  </div>
-</section>
-
-<section class="block tint">
+<section class="block welcome has-ghost">
+  <span class="bloom" aria-hidden="true"></span>
   <div class="wrap split">
-    <div class="photo" style="aspect-ratio:5/4;min-height:0"><img src="assets/img/summit/parents-circle.jpg" alt="Parents in a discussion circle at the Family Impact Summit 2026" loading="lazy"></div>
-    <div>
-      <p class="eyebrow">A whole-family approach</p>
-      <h2 class="h2">We work with the whole family, not one problem at a time.</h2>
-      <p class="lead" style="margin-top:1rem">We treat the family as one unit. A child may need school support while their parent needs a steady income to keep them in school. We work on both, with prayer and encouragement alongside practical help, and we connect families to partners who can provide what we can't alone.</p>
-      <div class="ctas"><a class="btn btn-ghost" href="what-we-do.html">Discover our approach</a></div>
+    <div class="rv">
+      <p class="eyebrow">About TFHI</p>
+      <h2 class="h2">Welcome to <b>Thriving Families</b> Help Initiative</h2>
+      <blockquote class="pull"><p>&ldquo;Everyone deserves the opportunity to thrive, not merely survive.&rdquo;</p><cite>Our central belief</cite></blockquote>
+      <p class="lead">We started in April 2023 with food relief for families in a hard season. Today we work with parents and children together, with prayer and encouragement alongside practical help, because the family is where lasting change begins.</p>
+      <div class="ctas"><a class="btn btn-dark" href="about.html">Learn more about us</a><a class="tlink" href="what-we-do.html">How we work</a></div>
+    </div>
+    <div class="leafpic rv">
+      <div class="leafpic-back" aria-hidden="true"></div>
+      <div class="leafpic-img"><img src="assets/img/summit/panel-prayer.jpg" width="675" height="1200" loading="lazy" alt="The panel praying with families at the Family Impact Summit 2026"></div>
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 120 120"><defs><path id="ring" d="M60,60 m-44,0 a44,44 0 1,1 88,0 a44,44 0 1,1 -88,0"/></defs><text><textPath href="#ring">FAITH-DRIVEN &#183; FAMILY-CENTRED &#183; SINCE 2023 &#183;</textPath></text></svg>
+        <img src="assets/img/tfhi-mark.png" width="240" height="240" alt="">
+      </div>
     </div>
   </div>
 </section>
 
-<section class="block motto">
+<section class="block who">
   <div class="wrap">
-    <p class="eyebrow">Our philosophy</p>
-    <h2>Develop families. Strengthen communities. <span>Contribute to national development.</span></h2>
+    <div class="sec-head center"><p class="eyebrow">Who we serve</p><h2>Three groups. <b>One family at a time.</b></h2>
+      <p>A child may need school support while their parent needs a steady income to keep them there. We work on both.</p></div>
+    <div class="who-grid">
+      <article class="who-card rv"><div class="photo"><img src="assets/img/summit/children-session-wide.jpg" alt="Young people in a group discussion at the Family Impact Summit 2026" loading="lazy"></div><h3>Children and <b>young people</b></h3><p>Ages about 7 to 18, especially those at risk of dropping out, and talented young people without the resources or guidance to grow.</p><a class="tlink" href="what-we-do.html#how">How we help</a></article>
+      <article class="who-card rv"><div class="photo"><img src="assets/img/summit/parents-circle.jpg" alt="Parents in a discussion circle at the Family Impact Summit 2026" loading="lazy"></div><h3>Parents and <b>caregivers</b></h3><p>Facing hardship or unstable work, often with skills that could earn a living given the right training, tools and opportunities.</p><a class="tlink" href="what-we-do.html#how">How we help</a></article>
+      <article class="who-card rv"><div class="photo"><img src="assets/img/summit/group.jpg" alt="Families, young people and volunteers together at the Family Impact Summit 2026" loading="lazy"></div><h3>The whole <b>family</b></h3><p>We treat the family as one unit and connect it to partners who can provide what we can't alone.</p><a class="tlink" href="about.html">Our approach</a></article>
+    </div>
+  </div>
+</section>
+
+<section class="block journey has-ghost">
+  <span class="bloom" aria-hidden="true"></span>
+  <div class="wrap">
+    <div class="row-head"><div><p class="eyebrow">Our work so far</p><h2 class="h2">From one outreach to <b>an ongoing journey</b></h2></div><a class="tlink" href="what-we-do.html#journey">See the full story</a></div>
+    <ol class="vine">
+      <li class="stop"><span class="bud" aria-hidden="true"></span><time datetime="2023-04">April 2023</time><h3>Community Giving Outreach</h3><p>Food and essential supplies for families during a hard season.</p></li>
+      <li class="stop"><span class="bud" aria-hidden="true"></span><time datetime="2024-12">December 2024</time><h3>2-Day Family Outreach</h3><p>Home visits with food relief, prayer and encouragement for each family.</p></li>
+      <li class="stop"><span class="bud" aria-hidden="true"></span><time datetime="2025">2025</time><h3>Follow-up and mentorship</h3><p>Ongoing sessions so support continues after the first visit.</p></li>
+      <li class="stop now"><span class="bud" aria-hidden="true"></span><time datetime="2026-06-27">27 June 2026</time><h3>Family Impact Summit</h3><a class="thumb" href="what-we-do.html#summit"><img src="assets/img/summit/group.jpg" width="1400" height="933" loading="lazy" alt="Everyone together at the Family Impact Summit 2026"></a><p>Our first summit, with sessions for parents and children, a panel and prayer.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block has-ghost">
+  <span class="bloom" aria-hidden="true"></span>
+  <div class="wrap split top">
+    <div class="rv">
+      <p class="eyebrow">The problem</p>
+      <h2 class="h2">Why poverty passes <b>from parents to children</b></h2>
+      <p class="lead" style="margin-top:1rem">Many families have real potential. What they lack is access to quality education, nutritious food, relevant skills and decent work.</p>
+    </div>
+    <ol class="nums">
+      <li class="rv"><span>1</span><div><h3>Talent without a path</h3><p>Bright children risk dropping out because their families can't afford school, training or guidance.</p></div></li>
+      <li class="rv"><span>2</span><div><h3>Skills without income</h3><p>Parents have skills and the will to work, but lack the training, tools or capital to earn steadily.</p></div></li>
+      <li class="rv"><span>3</span><div><h3>A cycle that repeats</h3><p>When both are held back, hardship carries into the next generation. So we work with parents and children together.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block vision has-ghost">
+  <span class="bloom" aria-hidden="true"></span>
+  <div class="wrap">
+    <p class="eyebrow">Vision and philosophy</p>
+    <h2 class="h2">What we are <b>working toward</b></h2>
+    <p class="label">Our vision</p>
+    <p class="vision-text rv">To build a world where families are empowered to live purposefully, thrive sustainably, and raise generations that transform communities and nations.</p>
+    <p class="label">Our philosophy</p>
+    <div class="ripple">
+      <div class="rip rv"><span class="ring r1" aria-hidden="true"></span><h3>Develop families</h3><p>Stable homes with a sustainable income and children in school.</p></div>
+      <div class="rip rv"><span class="ring r2" aria-hidden="true"></span><h3>Strengthen communities</h3><p>As families become stable and productive, the communities around them grow stronger.</p></div>
+      <div class="rip rv"><span class="ring r3" aria-hidden="true"></span><h3>Contribute to national development</h3><p>A nation can't reach its potential while many of its families are trapped in poverty.</p></div>
+    </div>
   </div>
 </section>
 
 <section class="block">
   <div class="wrap">
-    <div class="panel">
-      <div class="copy">
-        <p class="eyebrow">Family Impact Summit 2026</p>
-        <h2>Building strong families, creating lasting impact</h2>
-        <p class="d">On Saturday 27 June 2026, families joined us for the first Family Impact Summit. Parents and children took part in their own sessions, heard from a panel, and prayed together.</p>
-        <div class="ctas"><a class="btn btn-primary" href="what-we-do.html#summit">See the summit</a></div>
-      </div>
-      <div class="photo"><img src="assets/img/summit/panel-discussion.jpg" alt="Panel speakers sharing with families at the Family Impact Summit 2026" loading="lazy"></div>
+    <div class="row-head"><div><p class="eyebrow">Family Impact Summit 2026</p><h2 class="h2">Building strong families, <b>creating lasting impact</b></h2><p class="lead" style="margin-top:.8rem">Saturday 27 June 2026. Parents and children took part in their own sessions, heard from a panel, and prayed together.</p></div><a class="tlink" href="what-we-do.html#summit">See the summit</a></div>
+    <div class="pgrid">
+      <div class="photo"><img src="assets/img/summit/group-wide.jpg" alt="Everyone together at the close of the Family Impact Summit 2026" loading="lazy"></div>
+      <div class="photo"><img src="assets/img/summit/panel-discussion.jpg" alt="Panel speakers sharing with families" loading="lazy"></div>
+      <div class="photo"><img src="assets/img/summit/children-session.jpg" alt="Children and young people in their own session" loading="lazy"></div>
+      <div class="photo"><img src="assets/img/summit/panel-prayer.jpg" alt="The panel praying with families" loading="lazy"></div>
+      <div class="photo"><img src="assets/img/summit/parents-circle.jpg" alt="Parents in a discussion circle" loading="lazy"></div>
     </div>
   </div>
 </section>
 
 <section class="block tint">
   <div class="wrap">
-    <div class="sec-head"><p class="eyebrow">Global alignment</p><h2>Our work supports four UN Sustainable Development Goals</h2></div>
+    <div class="sec-head"><p class="eyebrow">Global alignment</p><h2>Our work supports <b>four UN Sustainable Development Goals</b></h2></div>
     <div class="cards c4">
-      <div class="card"><span class="kicker">SDG 1</span><h3>No Poverty</h3><p>Helping families improve their living conditions and build sustainable livelihoods.</p></div>
-      <div class="card"><span class="kicker">SDG 2</span><h3>Zero Hunger</h3><p>Promoting access to adequate, nutritious food and household food security.</p></div>
-      <div class="card"><span class="kicker">SDG 4</span><h3>Quality Education</h3><p>Expanding access to education, learning resources, mentorship and skills for young people.</p></div>
-      <div class="card"><span class="kicker">SDG 8</span><h3>Decent Work &amp; Economic Growth</h3><p>Promoting skills, entrepreneurship, business support and employment.</p></div>
+      <div class="card rv"><span class="kicker">SDG 1</span><h3>No Poverty</h3><p>Helping families improve their living conditions and build sustainable livelihoods.</p></div>
+      <div class="card rv"><span class="kicker">SDG 2</span><h3>Zero Hunger</h3><p>Promoting access to adequate, nutritious food and household food security.</p></div>
+      <div class="card rv"><span class="kicker">SDG 4</span><h3>Quality Education</h3><p>Expanding access to education, learning resources, mentorship and skills for young people.</p></div>
+      <div class="card rv"><span class="kicker">SDG 8</span><h3>Decent Work &amp; Economic Growth</h3><p>Promoting skills, entrepreneurship, business support and employment.</p></div>
     </div>
   </div>
 </section>
