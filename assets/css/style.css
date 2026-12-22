@@ -96,9 +96,9 @@ section.block{padding-block:clamp(3.2rem,7vw,5.5rem)}
 .hero .lead{max-width:34em;margin-top:1.3rem;font-size:1.16rem}
 .hero .copy,.hero-art{min-width:0}
 .hero-art{position:relative}
-.hero-art .photo{aspect-ratio:4/5;min-height:0;border-radius:200px 200px 24px 24px}
+.hero-art .photo{aspect-ratio:3/2;min-height:0;border-radius:120px 24px 24px 24px}
 .hero-art .mark{position:absolute;width:104px;left:-30px;top:48%;background:#fff;border-radius:50%;padding:18px;box-shadow:0 10px 30px rgba(22,58,16,.15)}
-@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art .photo{aspect-ratio:4/3;border-radius:24px}.hero-art .mark{top:auto;left:14px;bottom:-22px;width:84px;padding:14px}}
+@media (max-width:860px){.hero .wrap{grid-template-columns:1fr}.hero-art .photo{aspect-ratio:3/2;border-radius:24px}.hero-art .mark{top:auto;left:14px;bottom:-22px;width:84px;padding:14px}}
 
 /* stats */
 .impact{background:var(--mist);border-block:1px solid var(--line)}
