@@ -441,3 +441,68 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(13,37,9,.08)}
 .slides{z-index:0}
 @media (max-width:860px){.vine{margin-top:1.5rem}}
 .contact-list .soon{justify-self:start}
+
+/* ===== phones: everything below 760px. Wider screens are not affected. ===== */
+picture{display:contents}
+@media (max-width:760px){
+  .nb{white-space:nowrap}
+  section.block{padding-block:2.8rem}
+  .impact-float+section.block{padding-top:5.2rem}
+  .sec-head{margin-bottom:1.6rem}
+  .row-head{margin-bottom:1.4rem}
+  .row-head>.tlink{display:inline-block;padding-block:.7rem}
+
+  /* menu: comfortable rows, and the page behind stays put */
+  .menu-btn{min-height:44px}
+  .drawer{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overscroll-behavior:contain}
+  .drawer a{padding:.6rem 0}
+
+  /* home banner: photo on top in full colour, words below it on solid green */
+  .hero-show{--ph:clamp(190px,34vh,340px)}
+  @supports (height:1svh){.hero-show{--ph:clamp(190px,34svh,340px)}}
+  .slides,.shade{bottom:auto;height:var(--ph)}
+  .slides{overflow:hidden}
+  .shade{height:calc(var(--ph) + 1px)}
+  .shade{background:linear-gradient(0deg,var(--deep) 0%,rgba(13,37,9,.6) 22%,rgba(13,37,9,0) 60%)}
+  .hs-copy{padding-top:calc(var(--ph) + .7rem)}
+  .hs-copy h1{font-size:clamp(1.85rem,8.8vw,2.9rem);margin-top:.6rem}
+  .hs-copy .lead{font-size:1rem;line-height:1.5;margin-top:.9rem}
+  .hs-copy .ctas{margin-top:1.2rem}
+  .hs-controls{padding-block:1.3rem 1.2rem;align-items:center}
+  .hs-arrows button{width:44px;height:44px}
+  .hs-dots button{position:relative}
+  .hs-dots button::after{content:"";position:absolute;inset:-14px -5px}
+
+  /* empty photo slots are only filler when everything is stacked */
+  .photo.empty{display:none}
+
+  /* tighter stacks */
+  .stat{padding:1.1rem 1.1rem}
+  .card{padding:1.15rem 1.2rem;gap:.4rem}
+  .cards{gap:.8rem}
+  .card .tlink,.who-card .tlink{padding-block:.55rem}
+  .path{padding:1.4rem}
+  .leafpic{width:min(86%,340px)}
+  .tl li{padding-bottom:1.4rem}
+  #pray .photo img{object-position:center 28%}
+
+  /* vision: ripples beside the words instead of above them */
+  .ripple{gap:1.4rem}
+  .rip{display:grid;grid-template-columns:92px 1fr;column-gap:1.2rem;text-align:left}
+  .rip .ring{grid-row:1/3;align-self:center;margin:0 auto}
+  .rip h3{align-self:end}
+  .rip p{margin-inline:0}
+  .r1{width:44px;height:44px}.r2{width:60px;height:60px}.r3{width:76px;height:76px}
+
+  /* summit gallery: lead photo, then pairs */
+  .gallery{grid-template-columns:1fr 1fr;gap:.7rem}
+  .gallery .photo:first-child{grid-column:1/-1;aspect-ratio:3/2}
+
+  /* footer: links side by side, each row easy to tap */
+  footer .top{grid-template-columns:1fr 1fr;gap:1.4rem 1.5rem;padding-block:2.4rem 1.4rem}
+  footer .top>div:first-child,footer .top>div:last-child{grid-column:1/-1}
+  footer h4{margin-bottom:.2rem}
+  footer ul{gap:0}
+  footer ul a,footer .small a{display:inline-block;padding-block:.6rem}
+  .crumb a{display:inline-block;padding:.6rem .3rem .6rem 0;margin-block:-.6rem}
+}

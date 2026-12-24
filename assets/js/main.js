@@ -12,11 +12,16 @@
   var btn = document.getElementById('menu-btn');
   var drawer = document.getElementById('drawer');
   if (btn && drawer) {
-    btn.addEventListener('click', function () {
-      var open = drawer.hidden;
+    var setMenu = function (open) {
       drawer.hidden = !open;
       btn.setAttribute('aria-expanded', String(open));
       btn.textContent = open ? 'Close' : 'Menu';
+    };
+    btn.addEventListener('click', function () { setMenu(drawer.hidden); });
+    // Close after a choice: links to a section of the current page don't reload it
+    drawer.addEventListener('click', function (e) { if (e.target.closest('a')) setMenu(false); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !drawer.hidden) { setMenu(false); btn.focus(); }
     });
   }
 
@@ -121,6 +126,8 @@
 
     function load(i) {
       var img = slides[i] && slides[i].querySelector('img[data-src]');
+      var source = slides[i] && slides[i].querySelector('source[data-srcset]');
+      if (source) { source.srcset = source.getAttribute('data-srcset'); source.removeAttribute('data-srcset'); }
       if (img) { img.src = img.getAttribute('data-src'); img.removeAttribute('data-src'); }
     }
     function go(i) {
@@ -152,6 +159,17 @@
     show.querySelector('[data-go="prev"]').addEventListener('click', function () { go(cur - 1); });
     show.querySelector('[data-go="next"]').addEventListener('click', function () { go(cur + 1); });
     pauseBtn.addEventListener('click', function () { setPlaying(!playing); });
+    // Swipe left or right on touch screens; mostly vertical moves stay as scrolling
+    var x0 = null, y0 = 0;
+    show.addEventListener('touchstart', function (e) {
+      x0 = e.touches.length === 1 ? e.touches[0].clientX : null; y0 = e.touches[0].clientY;
+    }, { passive: true });
+    show.addEventListener('touchend', function (e) {
+      if (x0 === null) return;
+      var dx = e.changedTouches[0].clientX - x0, dy = e.changedTouches[0].clientY - y0;
+      x0 = null;
+      if (Math.abs(dx) > 45 && Math.abs(dx) > Math.abs(dy) * 1.5) go(cur + (dx < 0 ? 1 : -1));
+    }, { passive: true });
     document.addEventListener('visibilitychange', function () {
       if (document.hidden) clearTimeout(timer); else restart();
     });
