@@ -6,3 +6,5 @@ wrangler.jsonc
 .gitignore
 .github
 node_modules
+posts
+tools
