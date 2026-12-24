@@ -1,6 +1,6 @@
 # Thriving Families Help Initiative website
 
-The public website for the Thriving Families Help Initiative (TFHI). It's a plain static site: HTML, one stylesheet and one small script. There's no build step.
+The public website for the Thriving Families Help Initiative (TFHI). It's a plain static site: HTML, one stylesheet and one small script. Cloudflare runs no build step. Blog pages are the one exception to hand-written HTML: a script writes them before they're committed (see "Blog").
 
 ## Pages
 
@@ -10,6 +10,8 @@ The public website for the Thriving Families Help Initiative (TFHI). It's a plai
 | `what-we-do.html` | What we do (approach, who we serve, work so far, Family Impact Summit) |
 | `stories.html` | Family stories (waiting on families' permission) |
 | `family-spotlight.html` | Family Spotlight (families' businesses and how to buy from them; instructions for adding one are in the file) |
+| `blog.html` | Blog: the list of articles |
+| `blog/*.html` | One page per article (generated, don't edit by hand) |
 | `about.html` | About us (who we are, belief, vision, story, where we work) |
 | `take-action.html` | Pray, volunteer, partner |
 | `give.html` | Give |
@@ -35,10 +37,24 @@ The site runs as a Cloudflare Worker named `tfhiwebsite` that serves the files i
 - `.assetsignore` lists repo files that must not be published, such as this README. Add any new private file to it.
 - The `name` in `wrangler.jsonc` must stay the same as the Worker's name in Cloudflare.
 
+## Blog
+
+Articles are plain text files in `posts/`. To publish one:
+
+1. Copy `posts/_template.md` to `posts/2026-12-24-short-name.md`. The address becomes `/blog/short-name`.
+2. Fill in the details between the `---` lines and write the article below them. Remove `draft: true` when it's ready.
+3. Put photos in `assets/img/blog/`. For phones, add `name-s.webp` (640px wide) and `name-m.webp` (up to 1000px) beside `name.jpg`. Only use photos of people who have agreed to it, and never name a child.
+4. Run `node tools/build-blog.mjs`, then commit the article, `blog.html` and `blog/` together.
+
+`node tools/build-blog.mjs --drafts` includes drafts so you can preview them. Run it again without `--drafts` before committing. This repo is public, so anything in `posts/` can be read by anyone, drafts included.
+
+Article pages copy their menu and footer from `blog.html`. After changing either, run the script again. The site's address for link previews is `SITE` at the top of the script; change it when the domain changes.
+
 ## Content still needed
 
 Every spot waiting for content is marked in the HTML with a `TODO(content)` or `TODO(build)` comment. Search for `TODO` to find them all.
 
+- **Blog:** the first article.
 - **Family stories:** names, words and photos, only with each family's permission (`stories.html`). Replace the old organisation name with TFHI in every quote.
 - **Family Spotlight:** the first family's business name, trade, area, prices, business number and photo, with written permission for all of it (`family-spotlight.html`).
 - **Photos:** each green panel with the leaf mark is a photo slot. Its `data-photo-slot` attribute describes the photo that fits. Swap it for `<div class="photo"><img src="assets/img/....jpg" alt="..."></div>`.
