@@ -1,0 +1,140 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Family Spotlight | TFHI</title>
+<meta name="description" content="Meet families in the TFHI community, see the work they do, and support them by becoming a customer.">
+<meta property="og:title" content="Family Spotlight | TFHI">
+<meta property="og:description" content="Meet families in the TFHI community, see the work they do, and support them by becoming a customer.">
+<meta property="og:image" content="assets/img/tfhi-logo.png">
+<meta name="theme-color" content="#5EB23F">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;500;600;700;800&display=swap">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<div class="rail" aria-hidden="true"><i></i><span>Faith-driven &middot; Family-centred</span></div>
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="index.html"><img src="assets/img/tfhi-logo.png" width="720" height="278" alt="Thriving Families Help Initiative, home"></a>
+    <nav class="main" aria-label="Main"><div class="dd has"><a href="what-we-do.html">What we do</a><div class="menu"><a href="what-we-do.html#how">How we work</a><a href="what-we-do.html#who">Who we serve</a><a href="what-we-do.html#journey">Our work so far</a><a href="what-we-do.html#summit">Family Impact Summit</a></div></div><div class="dd has"><a href="stories.html">Stories</a><div class="menu"><a href="stories.html">Family stories</a><a href="family-spotlight.html" aria-current="page">Family Spotlight</a><a href="blog.html">Blog</a></div></div><div class="dd has"><a href="about.html">About us</a><div class="menu"><a href="about.html#who">Who we are</a><a href="about.html#story">Our story</a><a href="about.html#where">Where we work</a><a href="contact.html">Contact us</a></div></div><div class="dd has"><a href="take-action.html">Take action</a><div class="menu"><a href="take-action.html#pray">Pray with us</a><a href="take-action.html#volunteer">Volunteer</a><a href="take-action.html#partner">Partner with us</a></div></div><div class="dd"><a href="give.html">Give</a></div></nav>
+    <a class="btn btn-primary give-btn" href="give.html">Donate</a>
+    <button type="button" class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="drawer">Menu</button>
+  </div>
+  <nav class="wrap drawer" id="drawer" aria-label="Mobile" hidden><h4>What we do</h4><a href="what-we-do.html">Overview</a><a href="what-we-do.html#how">How we work</a><a href="what-we-do.html#who">Who we serve</a><a href="what-we-do.html#journey">Our work so far</a><a href="what-we-do.html#summit">Family Impact Summit</a><h4>Stories</h4><a href="stories.html">Family stories</a><a href="family-spotlight.html">Family Spotlight</a><a href="blog.html">Blog</a><h4>About us</h4><a href="about.html">Overview</a><a href="about.html#who">Who we are</a><a href="about.html#story">Our story</a><a href="about.html#where">Where we work</a><a href="contact.html">Contact us</a><h4>Take action</h4><a href="take-action.html">Overview</a><a href="take-action.html#pray">Pray with us</a><a href="take-action.html#volunteer">Volunteer</a><a href="take-action.html#partner">Partner with us</a><h4>Give</h4><a href="give.html">Give</a></nav>
+</header>
+<main id="main">
+<section class="page-hero has-ghost"><span class="bloom" aria-hidden="true"></span><div class="wrap">
+  <p class="crumb"><a href="index.html">Home</a> / <a href="stories.html">Stories</a> / Family Spotlight</p>
+  <h1>Meet a family. <b>Become a customer.</b></h1>
+  <p class="lead">Food and money help a family through a hard week. Regular customers help them stand on their own. Here we introduce families in our community, the work they do, and how to buy from them.</p>
+</div></section>
+
+<!--
+  FAMILY SPOTLIGHT: HOW TO ADD A FAMILY
+  This repository is public. Only add a family once they have agreed, in writing, to everything shown about them:
+  the business name, area, photo, phone number, and being linked with TFHI.
+  Use a business number, name the area and not the home address, and never name children.
+
+  1. Replace everything between SPOTLIGHT START and SPOTLIGHT END with this:
+
+  <article class="stall rv">
+    <div class="awning" aria-hidden="true"></div>
+    <div class="stall-in">
+      <div class="photo"><picture><source media="(max-width:760px)" type="image/webp" srcset="assets/img/spotlight/NAME-s.webp 640w, assets/img/spotlight/NAME-m.webp 1000w" sizes="92vw"><img src="assets/img/spotlight/NAME.jpg" alt="WHO at work, doing WHAT"></picture></div>
+      <div class="stall-copy">
+        <span class="kicker">TRADE · AREA, STATE</span>
+        <h2 class="h2">BUSINESS OR FAMILY NAME</h2>
+        <p class="lead">Two or three sentences on what they do and what they are working toward.</p>
+        <h3>What you can buy</h3>
+        <ul class="goods"><li><span>ITEM</span><b>from ₦0,000</b></li></ul>
+        <div class="ctas"><a class="btn btn-primary" href="https://wa.me/234XXXXXXXXXX">Order on WhatsApp</a><a class="btn btn-ghost" href="tel:+234XXXXXXXXXX">Call 0XXX XXX XXXX</a></div>
+      </div>
+    </div>
+  </article>
+
+  2. When there is a new spotlight, move the previous family into the MORE FAMILIES block as a card:
+
+  <section class="block tint">
+    <div class="wrap">
+      <div class="sec-head"><p class="eyebrow">More families</p><h2>Still open <b>for business</b></h2></div>
+      <div class="cards">
+        <article class="card media"><div class="awning small" aria-hidden="true"></div><div class="photo">...</div><div class="in"><span class="kicker">TRADE · AREA</span><h3>NAME</h3><p>One sentence.</p><a class="tlink" href="https://wa.me/234XXXXXXXXXX">Order on WhatsApp</a></div></article>
+      </div>
+    </div>
+  </section>
+-->
+<section class="block" id="spotlight">
+  <div class="wrap">
+<!-- SPOTLIGHT START -->
+    <div class="stall">
+      <div class="awning" aria-hidden="true"></div>
+      <div class="stall-in">
+        <div class="photo empty" role="presentation" data-photo-slot="A family at work in their business (with consent)"></div>
+        <div class="stall-copy">
+          <span class="soon">Opening soon</span>
+          <h2 class="h2">This spot is for <b>our first family</b></h2>
+          <p class="lead">We only feature a family once they've said yes. When the first one does, you'll find what they do, what they sell and how to order from them right here.</p>
+          <div class="ctas"><a class="btn btn-primary" href="mailto:tfhiofficial@gmail.com?subject=Tell%20me%20when%20the%20first%20Family%20Spotlight%20is%20up">Email us to hear when it's up</a></div>
+        </div>
+      </div>
+    </div>
+<!-- SPOTLIGHT END -->
+  </div>
+</section>
+<!-- MORE FAMILIES START -->
+<!-- MORE FAMILIES END -->
+
+<section class="block has-ghost">
+  <span class="bloom" aria-hidden="true"></span>
+  <div class="wrap split top">
+    <div class="rv">
+      <p class="eyebrow">Why it matters</p>
+      <h2 class="h2">A purchase does something <b>a gift can't</b></h2>
+      <p class="lead" style="margin-top:1rem">It tells a parent their work is worth paying for. And when customers come back, there's income to plan around, for food, for school and for the business itself.</p>
+      <blockquote class="pull"><p>&ldquo;May the favour of the Lord our God rest on us; establish the work of our hands for us.&rdquo;</p><cite>Psalm 90:17 (NIV)</cite></blockquote>
+    </div>
+    <ol class="nums">
+      <li class="rv"><span>1</span><div><h3>Buy from them</h3><p>Need what they sell? Go to them first. If the work is good, go back.</p></div></li>
+      <li class="rv"><span>2</span><div><h3>Bring them a bigger order</h3><p>Think of them for your church programme, office, school or family event.</p></div></li>
+      <li class="rv"><span>3</span><div><h3>Pass their name on</h3><p>Share their spotlight with a friend or a WhatsApp group. Many small businesses grow by word of mouth.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section class="block tint">
+  <div class="wrap">
+    <div class="sec-head"><p class="eyebrow">How the spotlight works</p><h2>The family <b>is in charge</b></h2></div>
+    <div class="cards">
+      <div class="card rv"><h3>They choose to be here</h3><p>We only feature families who have agreed. They see their page first, and can change it or take it down whenever they like.</p></div>
+      <div class="card rv"><h3>You deal with them directly</h3><p>Orders, prices and payment are between you and the family's business.</p></div>
+      <div class="card rv"><h3>We protect their privacy</h3><p>We share the area they work in, not their home address, and we don't name their children.</p></div>
+    </div>
+    <div class="nudge rv"><div><h3>Are you a TFHI family with a business or a skill?</h3><p>Tell us what you do and we'll talk about featuring you.</p></div><a class="btn btn-dark" href="mailto:tfhiofficial@gmail.com?subject=Family%20Spotlight">Email us</a></div>
+  </div>
+</section>
+</main>
+<footer>
+  <div class="wrap top">
+    <div>
+      <img src="assets/img/tfhi-logo.png" width="720" height="278" alt="Thriving Families Help Initiative">
+      <p class="tag">Develop families. Strengthen communities. Contribute to national development.</p>
+    </div>
+    <div><h4>Explore</h4><ul><li><a href="what-we-do.html">What we do</a></li><li><a href="stories.html">Stories</a></li><li><a href="family-spotlight.html">Family Spotlight</a></li><li><a href="blog.html">Blog</a></li><li><a href="about.html">About us</a></li><li><a href="contact.html">Contact</a></li></ul></div>
+    <div><h4>Take action</h4><ul><li><a href="give.html">Give</a></li><li><a href="take-action.html#pray">Pray</a></li><li><a href="take-action.html#volunteer">Volunteer</a></li><li><a href="take-action.html#partner">Partner</a></li></ul></div>
+    <div><h4>Get in touch</h4><p class="small"><a href="mailto:tfhiofficial@gmail.com">tfhiofficial@gmail.com</a></p><p class="small" style="margin-top:.4rem">Based in Nigeria</p>
+      <!-- TODO(content): add phone/WhatsApp and social links here once supplied. -->
+    </div>
+  </div>
+  <div class="wrap bottom"><span>&copy; 2026 Thriving Families Help Initiative</span>
+    <!-- TODO(content): add registration number, e.g. "Registered in Nigeria, CAC no. ..." -->
+  </div>
+</footer>
+<script src="assets/js/main.js"></script>
+</body>
+</html>
