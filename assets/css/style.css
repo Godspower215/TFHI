@@ -442,6 +442,28 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(13,37,9,.08)}
 @media (max-width:860px){.vine{margin-top:1.5rem}}
 .contact-list .soon{justify-self:start}
 
+/* ===== family spotlight: a market stall with a leaf-green awning ===== */
+.stall{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 24px 50px rgba(13,37,9,.1)}
+.awning{--s:44px;height:74px;background:linear-gradient(90deg,var(--mist) 25%,var(--leaf) 25% 75%,var(--mist) 75%) 50% 0/calc(var(--s) * 2) 100% repeat-x;-webkit-mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--s) / 2) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--s) / 2 - .5px),transparent calc(var(--s) / 2)) 50% 100%/var(--s) calc(var(--s) / 2) repeat-x;mask:linear-gradient(#000 0 0) top/100% calc(100% - var(--s) / 2) no-repeat,radial-gradient(circle at 50% 0,#000 calc(var(--s) / 2 - .5px),transparent calc(var(--s) / 2)) 50% 100%/var(--s) calc(var(--s) / 2) repeat-x}
+.awning.small{--s:28px;height:40px}
+.stall-in{display:grid;grid-template-columns:1fr 1.15fr;gap:clamp(1.5rem,4vw,3.5rem);padding:clamp(1.2rem,3vw,2.4rem);align-items:center}
+.stall-in>*{min-width:0}
+.stall .photo{aspect-ratio:4/5;min-height:0;max-height:560px;width:100%;border-radius:120px 24px 120px 24px}
+.stall .kicker{font-weight:600;color:var(--leaf-ink)}
+.stall .lead{margin-top:1rem}
+.stall-copy h3{margin-top:1.6rem;font-size:1.1rem}
+.goods{list-style:none;margin:.5rem 0 0;padding:0}
+.goods li{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.2rem 1rem;padding:.7rem 0;border-bottom:1px solid var(--line)}
+.goods b{font-weight:600;color:var(--leaf-ink)}
+.nudge{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem 2rem;margin-top:1.6rem;padding:1.5rem 1.8rem;background:var(--sprout);border-radius:16px 48px 16px 48px}
+.nudge>div{flex:1 1 20rem}
+.nudge p{margin-top:.25rem}
+.block>.wrap>.nudge:first-child{margin-top:0}
+.menu a[aria-current="page"]{background:var(--mist);color:var(--leaf-ink)}
+.dd:has(.menu [aria-current])>a{background:var(--mist);color:var(--leaf-ink)}
+@media (max-width:860px){.stall-in{grid-template-columns:1fr}.stall .photo{aspect-ratio:4/3;border-radius:72px 18px 72px 18px}}
+@media (max-width:760px){.awning{--s:32px;height:54px}.nudge{padding:1.2rem 1.3rem}}
+
 /* ===== phones: everything below 760px. Wider screens are not affected. ===== */
 picture{display:contents}
 @media (max-width:760px){
