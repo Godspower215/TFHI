@@ -58,8 +58,16 @@ nav.main{display:flex;gap:.3rem;margin-left:auto;font-weight:500;font-size:.95re
 .dd:hover .menu,.dd:focus-within .menu{display:block}
 .menu-btn{display:none;background:none;border:1.5px solid var(--line);border-radius:10px;padding:.55rem .8rem;cursor:pointer;font:600 .9rem var(--body);color:var(--ink)}
 .drawer{border-top:1px solid var(--line);padding-block:.4rem 1.2rem;max-height:calc(100vh - 80px);overflow-y:auto}
-.drawer h4{margin:.9rem 0 .2rem;font-size:.75rem;letter-spacing:.14em;text-transform:uppercase;color:var(--leaf-ink)}
 .drawer a{display:block;padding:.45rem 0;text-decoration:none;font-weight:500}
+/* main items only; each submenu opens when its item is tapped */
+.drawer details,.drawer .top{border-bottom:1px solid var(--line)}
+.drawer>:last-child{border-bottom:0}
+.drawer summary,.drawer .top{display:flex;align-items:center;justify-content:space-between;min-height:54px;padding:0 .2rem;font-size:1.1rem;font-weight:600;cursor:pointer;list-style:none}
+.drawer summary::-webkit-details-marker{display:none}
+.drawer summary::after{content:"";width:9px;height:9px;margin-right:.3rem;border-right:2px solid var(--leaf-ink);border-bottom:2px solid var(--leaf-ink);transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+.drawer details[open] summary{color:var(--leaf-ink)}
+.drawer details[open] summary::after{transform:translateY(2px) rotate(225deg)}
+.drawer .sub{margin:0 0 .8rem .2rem;padding-left:1rem;border-left:2px solid var(--sprout)}
 @media (max-width:980px){nav.main{display:none}.menu-btn{display:block}.menu-btn{margin-left:auto}}
 @media (max-width:420px){.brand img{height:40px}}
 
@@ -480,7 +488,7 @@ picture{display:contents}
   /* menu: comfortable rows, and the page behind stays put */
   .menu-btn{min-height:44px}
   .drawer{max-height:calc(100vh - 66px);max-height:calc(100dvh - 66px);overscroll-behavior:contain}
-  .drawer a{padding:.6rem 0}
+  .drawer .sub a{padding:.6rem 0}
 
   /* home banner: photo on top in full colour, words below it on solid green */
   .hero-show{--ph:clamp(190px,34vh,340px)}
