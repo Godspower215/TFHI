@@ -14,6 +14,8 @@
   if (btn && drawer) {
     var setMenu = function (open) {
       drawer.hidden = !open;
+      // Submenus always start closed
+      drawer.querySelectorAll('details[open]').forEach(function (d) { d.open = false; });
       btn.setAttribute('aria-expanded', String(open));
       btn.textContent = open ? 'Close' : 'Menu';
     };
