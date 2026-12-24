@@ -13,7 +13,7 @@ The public website for the Thriving Families Help Initiative (TFHI). It's a plai
 | `blog.html` | Blog: the list of articles |
 | `blog/*.html` | One page per article (generated, don't edit by hand) |
 | `about.html` | About us (who we are, belief, vision, story, where we work) |
-| `take-action.html` | Pray, volunteer, partner |
+| `take-action.html` | Volunteer, partner |
 | `give.html` | Give |
 | `contact.html` | Contact |
 | `404.html` | Page not found |
