@@ -475,6 +475,38 @@ header.site.scrolled{box-shadow:0 8px 24px rgba(13,37,9,.08)}
 @media (max-width:860px){.stall-in{grid-template-columns:1fr}.stall .photo{aspect-ratio:4/3;border-radius:72px 18px 72px 18px}}
 @media (max-width:760px){.awning{--s:32px;height:54px}.nudge{padding:1.2rem 1.3rem}}
 
+/* ===== reviewed script: areas, steps, values and programmes ===== */
+.hs-copy .lead+.lead{margin-top:.8rem}
+.vm{display:grid;grid-template-columns:1fr 1fr;gap:1rem clamp(2rem,5vw,4.5rem)}
+.vm .vision-text{font-size:clamp(1.2rem,1.9vw,1.55rem);line-height:1.4}
+.sec-head.wide{max-width:52rem}
+.how-intro{margin-bottom:2.6rem}
+ol.cards{list-style:none;margin:0;padding:0}
+.num{width:38px;height:38px;border-radius:50%;background:var(--leaf);color:#fff;display:grid;place-items:center;font-weight:700}
+.steps .card{padding:1.8rem}
+.steps .card .first{color:var(--ink);font-size:1.02rem}
+/* number inside the logo's leaf shape */
+.leafnum{display:grid;place-items:center;width:64px;height:64px;border-radius:0 100% 0 100%;background:var(--sprout);color:var(--root)}
+.leafnum i{font-style:normal;font-weight:700;font-size:1.35rem}
+.areas{border-bottom:1px solid var(--line)}
+.area{display:grid;grid-template-columns:64px 1fr 1.15fr;gap:1rem clamp(1.4rem,3.5vw,3rem);padding-block:clamp(2rem,4vw,3rem);border-top:1px solid var(--line);align-items:start}
+.area>*{min-width:0}
+.area h2,.area h3{font-size:clamp(1.5rem,2.4vw,1.95rem);font-weight:600;letter-spacing:-.01em;line-height:1.18}
+.area .lead{margin-top:.8rem}
+.area .soon{margin-bottom:.7rem}
+.area-head .tlink{display:inline-block;margin-top:1rem}
+.prog{scroll-margin-top:90px}
+.prog.feature{padding-block:clamp(2rem,4vw,3rem);border-top:1px solid var(--line)}
+.prog.feature h2{margin-top:1rem;font-weight:600}
+.gal-cap{margin-top:1.4rem;color:var(--muted)}
+.jump ol{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:.6rem}
+.jump a{display:block;padding:.65rem 1.1rem;border:1px solid var(--line);border-radius:0 18px 0 18px;background:var(--mist);font-weight:600;font-size:.95rem;text-decoration:none}
+.jump a:hover{background:var(--sprout)}
+/* "Read more": always open on wide screens, tap to open on phones */
+.more-in>*+*{margin-top:.9rem}
+.more summary{display:none}
+@media (max-width:860px){.vm{grid-template-columns:1fr}.area{grid-template-columns:64px 1fr}.area .more{grid-column:2}}
+
 /* ===== phones: everything below 760px. Wider screens are not affected. ===== */
 picture{display:contents}
 @media (max-width:760px){
@@ -537,4 +569,24 @@ picture{display:contents}
   footer ul{gap:0}
   footer ul a,footer .small a{display:inline-block;padding-block:.6rem}
   .crumb a{display:inline-block;padding:.6rem .3rem .6rem 0;margin-block:-.6rem}
+
+  /* the banner has two paragraphs: a shorter photo keeps the buttons on the first screen */
+  .hero-show{--ph:clamp(170px,24vh,250px)}
+  @supports (height:1svh){.hero-show{--ph:clamp(170px,24svh,250px)}}
+  .hs-copy .lead{font-size:.97rem;line-height:1.45;margin-top:.7rem}
+  .hs-copy .lead+.lead{margin-top:.55rem}
+  .hs-copy .ctas{margin-top:1rem}
+
+  /* reviewed script: numbers above titles, detail behind "Read more" */
+  .how-intro{margin-bottom:1.6rem}
+  .area{display:block;padding-block:1.6rem}
+  .leafnum{width:48px;height:48px;margin-bottom:.8rem}
+  .leafnum i{font-size:1.1rem}
+  .area .lead{font-size:1.02rem;margin-top:.5rem}
+  .steps .card{padding:1.3rem 1.2rem}
+  .more summary{display:inline-flex;align-items:center;gap:.6em;min-height:44px;margin-top:.3rem;font-weight:600;color:var(--leaf-ink);cursor:pointer;list-style:none}
+  .more summary::-webkit-details-marker{display:none}
+  .more summary::after{content:"";width:8px;height:8px;border-right:2px solid;border-bottom:2px solid;transform:translateY(-2px) rotate(45deg);transition:transform .2s}
+  .more[open] summary::after{transform:translateY(2px) rotate(225deg)}
+  .jump a{padding:.75rem 1rem}
 }

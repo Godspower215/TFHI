@@ -7,18 +7,23 @@ The public website for the Thriving Families Help Initiative (TFHI). It's a plai
 | File | Page |
 |---|---|
 | `index.html` | Home |
-| `what-we-do.html` | What we do (approach, who we serve, work so far, Family Impact Summit) |
+| `what-we-do.html` | What we do (four areas, how we do it, who we serve, work so far) |
+| `programmes.html` | Our programmes (six programmes, with the Family Impact Summit photos) |
 | `stories.html` | Family stories (waiting on families' permission) |
 | `family-spotlight.html` | Family Spotlight (families' businesses and how to buy from them; instructions for adding one are in the file) |
 | `blog.html` | Blog: the list of articles |
 | `blog/*.html` | One page per article (generated, don't edit by hand) |
-| `about.html` | About us (who we are, belief, vision, story, where we work) |
+| `about.html` | About us (who we are, vision, mission, core values, story, where we work) |
 | `take-action.html` | Volunteer, partner |
 | `give.html` | Give |
 | `contact.html` | Contact |
 | `404.html` | Page not found |
 
 Styles are in `assets/css/style.css`, logos in `assets/img/`.
+
+The wording on the home, about, what we do and programmes pages comes from the reviewed web script (December 2026). Change it only with the team's agreement.
+
+Long sections use `<details class="more" open>`: fully shown on wide screens, behind "Read more" on phones.
 
 ## Preview locally
 
@@ -62,7 +67,7 @@ Every spot waiting for content is marked in the HTML with a `TODO(content)` or `
 - **Registration number** (footer and `give.html`).
 - **Online giving:** choose a provider and currency, then replace the "Online giving" card on `give.html`.
 - **Forms:** the volunteer and contact forms are switched off until connected to a service (e.g. Formspree or a Cloudflare Pages Function). Remove `disabled` once connected.
-- **Programmes:** what TFHI runs today under each area on `what-we-do.html`.
-- **Family Impact Summit:** whether the June 2026 summit took place, and its highlights or next date.
+- **Programmes:** dates for the Boot Camp and the Showcase. Both carry a "Planned" label on `programmes.html`; remove it once they have run.
+- **Family Impact Summit:** the date of the next edition.
 - **Founder's story and team** (`about.html`).
 - **Impact figures:** update the numbers on the home page as they grow.

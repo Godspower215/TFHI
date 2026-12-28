@@ -27,6 +27,16 @@
     });
   }
 
+  // Long sections: open on wide screens, behind "Read more" on phones.
+  // They are open in the HTML, so nothing is hidden if this script doesn't run.
+  var mores = document.querySelectorAll('.more');
+  if (mores.length && window.matchMedia) {
+    var phone = window.matchMedia('(max-width:760px)');
+    var setMores = function () { for (var m = 0; m < mores.length; m++) mores[m].open = !phone.matches; };
+    setMores();
+    if (phone.addEventListener) phone.addEventListener('change', setMores);
+  }
+
   // Elements that fade up as they scroll into view
   var auto = document.querySelectorAll('.sec-head, .cards .card, .ways li, .tl li, .panel, .gallery .photo, .pgrid .photo, .form-card, .faq details, .path');
   for (var a = 0; a < auto.length; a++) auto[a].classList.add('rv');
